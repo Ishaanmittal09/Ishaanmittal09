@@ -15,11 +15,13 @@ I'm a B.Tech Electrical Engineering student at NSUT Delhi, interested in **Digit
 
 ---
 
-### Tools & Interests
+### Skills & Tools
 
-- **Hardware / RTL:** Verilog, FPGA (Artix-7, Kintex-7), Icarus Verilog, GTKWave, OpenROAD
-- **Embedded:** Embedded C, CAN, SPI, I2C, UART, Zephyr RTOS
-- **Environment:** Linux, GCC, Make, Git
+- **Languages:** C (C11), Verilog, Python, Bash *(learning SystemVerilog & Rust)*
+- **VLSI / RTL & FPGA:** Digital Logic Design, Computer Architecture, Pipelined Processors, AMBA APB, Xilinx Vivado (Artix-7, Kintex-7), Icarus Verilog, GTKWave, OpenROAD
+- **Embedded Systems:** Bare-Metal Embedded C, Zephyr RTOS, RTOS Internals (Priority Scheduling, Mutexes, Semaphores, IPC), CAN, SPI, I2C, UART
+- **Core ECE:** Microprocessors, Analog & Digital Electronics, Network Theory, Signals & Systems, Control Systems
+- **Development & Verification:** Linux, GCC, Make, Git, GitHub Actions CI, AddressSanitizer / UBSan, Self-Checking Testbenches
 
 ---
 
