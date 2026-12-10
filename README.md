@@ -1,6 +1,6 @@
 # Hi, I'm Ishaan Mittal
 
-I'm a B.Tech Electrical Engineering student at NSUT Delhi, interested in **Digital Electronics**, **RTL / VLSI Design**, and **Embedded Systems**. Most of my repositories are hands-on hardware and low-level C projects I build to understand how processors, peripherals, and RTOS kernels actually work under the hood.
+I'm a B.Tech Electrical Engineering graduate from NSUT Delhi, interested in **Digital Electronics**, **RTL / VLSI Design**, and **Embedded Systems**. Most of my repositories are hands-on hardware and low-level C projects I build to understand how processors, peripherals, and RTOS kernels actually work under the hood.
 
 ---
 
