@@ -8,8 +8,8 @@ I'm a B.Tech Electrical Engineering graduate from NSUT Delhi, interested in **Di
 
 | Repository | Stack | Overview |
 | :--- | :--- | :--- |
-| [5-Stage-RISC-Pipelined-Processor](https://github.com/Ishaanmittal09/5-Stage-RISC-Pipelined-Processor) | Verilog | Modular 32-bit 5-stage Harvard RISC pipeline with EX/MEM/WB forwarding, load-use hazard stalling, branch flushing, and a self-checking testbench. |
-| [apb-uart-ip](https://github.com/Ishaanmittal09/apb-uart-ip) | Verilog | Synthesizable AMBA APB UART IP core with TX/RX FIFOs, configurable baud rate, and simulation testbench. |
-| [systolic-array-tpu](https://github.com/Ishaanmittal09/systolic-array-tpu) | Verilog | Synthesizable 4x4 INT8 systolic array mini-TPU with Ping-Pong double-buffered scratchpad, AMBA AXI4-Lite slave (`WSTRB`/`SLVERR`), dual-clock Gray-code CDC FIFOs, and 69/69 verified tests. |
+| [systolic-array-tpu](https://github.com/Ishaanmittal09/systolic-array-tpu) | Verilog | Dual-clock 4x4 INT8 systolic array mini-TPU SoC with Ping-Pong scratchpad, 33-bit Bias/ReLU/INT8 post-processing, AMBA AXI4-Lite (`WSTRB`/`SLVERR`), burst DMA, Gray-code Async CDC FIFOs, 91/91 verified tests, and OpenROAD Nangate45 RTL-to-GDSII signoff (366.22 MHz, 0 DRC). |
+| [5-Stage-RISC-Pipelined-Processor](https://github.com/Ishaanmittal09/5-Stage-RISC-Pipelined-Processor) | Verilog | Modular 32-bit 5-stage Harvard RISC processor (MIPS-inspired ISA) with EX/MEM/WB forwarding, load-use hazard stalling, branch flushing, hardware CPI counters, and 53/53 CI-verified tests. |
+| [apb-uart-ip](https://github.com/Ishaanmittal09/apb-uart-ip) | Verilog | Synthesizable AMBA APB3 UART IP core with 16-entry FWFT TX/RX FIFOs, 16x oversampling baud generator, 2-FF RX synchronizer, W1C error interrupts, and 31/31 CI-verified tests. |
 | [pico-rtos](https://github.com/Ishaanmittal09/pico-rtos) | C11 | Zero-`malloc` mini-RTOS kernel with an O(1) priority bitmap scheduler, Priority Inheritance mutexes, semaphores, static queues, software timers, and a Mars Pathfinder priority-inversion demo. |
 | [ev-vcu-can-firmware](https://github.com/Ishaanmittal09/ev-vcu-can-firmware) | C11 | Zero-`malloc` EV scooter Vehicle Control Unit (VCU) CAN firmware stack with dual-ADC throttle plausibility, state machine, fault handling, and 58/58 ASan-verified tests. |
